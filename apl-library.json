@@ -1,20 +1,20 @@
 {
-  "name": "alibabacloud_tea",
-  "package": "alibabacloud-tea",
-  "version": "1.0.0",
-  "title": "مكتبة alibabacloud_tea — مكتبة Tea للغة APL للغة APL",
-  "description": "مكتبة Tea للغة APL. كلمات عربية للغة APL تلف حزمة Tea.",
-  "entry": "alibabacloud_tea_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "alibabacloud-tea"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "alibabacloud_tea"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-alibabacloud_tea"
+ "name": "alibabacloud_tea",
+ "package": "alibabacloud-tea",
+ "version": "1.0.0",
+ "title": "مكتبة alibabacloud_tea للغة APL",
+ "description": "مكتبة Tea للغة APL. كلمات عربية للغة APL تلف حزمة Tea.",
+ "entry": "alibabacloud_tea_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "alibabacloud-tea"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "alibabacloud_tea"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-alibabacloud_tea"
 }
